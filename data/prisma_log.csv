@@ -1,0 +1,27 @@
+date,database,query_string,records_returned,duplicates,excluded_title_abstract,full_text_assessed,excluded_full_text,exclusion_reason,included
+Phases 1-4 (prior),IEEE Xplore / Scopus / Optica,Initial corpus generation (aggregate),428,38,265,125,85,Simulation-only PHY; off-topic,40
+2026-08-30,IEEE Xplore,"F1: (""micro-LED"" OR ""micro LED"") AND (""visible light communication"") AND (""bandwidth"")",60,7,34,19,3,"Off-domain (deep-UV, cryogenic); display-only; 1 cross-batch resubmission",16
+2026-08-30,IEEE Xplore,"F1: (""GaN"" AND ""modulation bandwidth"") AND (""junction capacitance"")",0,0,0,0,0,Zero records returned; reported in Sec. II-A as evidence that C_j and bandwidth are seldom co-reported,0
+2026-08-30,IEEE Xplore,"F1: (""VCSEL"") AND (""visible light communication"" OR ""optical wireless"")",96,2,79,15,10,Off-domain (underwater/space/SWIPT); fibre-FSO hybrid; network-level,5
+2026-08-30,IEEE Xplore,"F1: (""micro-LED"") AND (""equivalent circuit model"" OR ""RC time constant"")",7,3,2,2,0,,2
+2026-08-30,IEEE Xplore,"F1: (""LED"") AND (""efficiency droop"") AND (""modulation bandwidth"")",2,1,0,1,0,,1
+2026-08-30,IEEE Xplore,"F1: (""micro-LED array"") AND (""Gbps"" OR ""gigabit"")",6,3,1,2,0,,2
+2026-08-30,IEEE Xplore,"F1: (""laser diode"") AND (""visible light communication"") AND (""eye safety"")",8,0,3,5,4,IEEE 802.15.7 drafts superseded by the published standard,1
+2026-08-31,IEEE Xplore,"F3: (""visible light communication"") AND (""FPGA"") AND (""real-time"")",30,4,9,17,3,"Wrong medium (POF, underwater); channel emulator; RF VANET; M-FSK theory; navigation. Duplicates already cited as ref23/24/25/31",14
+2026-08-31,IEEE Xplore,"F3: (""VLC receiver"") AND (""CMOS"") AND (""power consumption"")",2,0,0,2,0,,2
+2026-08-31,IEEE Xplore,"F3: (""optical wireless"") AND (""ASIC"" OR ""system-on-chip"") AND (""baseband"")",4,2,1,1,0,"5G mmWave SoC is RF, not optical; 2 internal duplicates of Q1",1
+2026-08-31,IEEE Xplore,"F3: (""DCO-OFDM"" OR ""ACO-OFDM"") AND (""FPGA implementation"")",2,0,0,2,0,,2
+2026-08-31,IEEE Xplore,"F3: (""LiFi"" OR ""Li-Fi"") AND (""transceiver"") AND (""energy efficiency"")",3,0,2,1,0,Angle-diversity MIMO routed to File 2; rural deployment case study out of scope,1
+2026-08-31,IEEE Xplore,"F2: (""Publication Title"":""Journal of Solid-State Circuits"") AND (""optical wireless"" OR ""visible light"")",9,0,7,2,0,"X-ray detectors, image sensors, neural implants, phased arrays: venue match without topic match",2
+2026-08-31,IEEE Xplore,"F2: (""CMOS"") AND (""optical receiver"") AND (""transimpedance"") AND (""power"")",123,0,116,7,1,116 not screened in depth. Full-text exclusion: Jung 2015 predates the 2018 inclusion window,6
+2026-08-31,IEEE Xplore,"F2: (""visible light communication"") AND (""energy per bit"" OR ""pJ/bit"")",8,1,6,1,0,5 records predate the 2018 window; 1 simulation-only (EPACO-OFDM); 1 duplicate,1
+2026-08-31,IEEE Xplore,"F2: (""LED driver"") AND (""CMOS"") AND (""data rate"")",3,2,0,1,1,"Duplicates: JSSC LED driver, and Yan et al. (ref11). Full-text exclusion: Optocoupling in CMOS is a monolithic optocoupler, not a VLC driver",0
+2026-08-31,IEEE Xplore,"F2: (""Li-Fi"" OR ""LiFi"") AND (""chip"" OR ""silicon"") AND (""power consumption"")",4,0,3,1,0,Channel-modelling simulation; underwater; intraocular-lens biomedical link,1
+2026-09-01,IEEE Xplore,"F4: (""IEEE 802.11bb"") AND (""implementation"" OR ""testbed"" OR ""prototype"")",5,0,0,5,0,,5
+2026-09-01,IEEE Xplore,"F4: (""IEEE 802.15.13"") AND (""hardware"" OR ""real-time"")",0,0,0,0,0,"ZERO RECORDS RETURNED. Reported in Sec. V as evidence that 802.15.13 hardware validation is confined to the groups already cited (ref26, ref33, ref34)",0
+2026-09-01,IEEE Xplore,"F4: (""IEEE 802.15.7"") AND (""prototype"")",1,0,0,1,0,,1
+2026-09-01,IEEE Xplore,"F4: (""LiFi"") AND (""handover"") AND (""measurement"")",7,0,5,2,0,Five records are handover or mobility modelling without hardware measurement,2
+2026-09-01,IEEE Xplore,"F4: (""hybrid LiFi WiFi"") AND (""testbed"" OR ""experimental"")",1,1,0,0,0,"Duplicate: Ancillotti et al., already cited as ref37",0
+2026-09-01,IEEE Xplore,"F4: (""OpenVLC"" OR ""visible light communication testbed"")",10,1,5,4,0,Duplicate: Guzman et al. (ref36). Excluded: underwater testbed; two time-of-flight sensing papers; audio quality assessment; AI-hybrid position paper,4
+2026-09-01,IEEE Xplore,"F4: (""optical wireless"") AND (""software defined radio"")",16,0,14,2,1,"Excluded at screening: underwater video (x2), long-haul FSO, WDM-PON fibre, space-link LDPC, atmospheric and CO2 propagation, LoRa water-air. Full-text exclusion: gr-owc reports simulation results only",1
+,,TOTAL,835,65,552,218,108,,110

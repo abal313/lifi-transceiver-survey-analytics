@@ -1,0 +1,32 @@
+ref_key,first_author,year,venue,platform,paradigm,process_or_device,modulation,FEC,data_rate_Mbps,POWER_W,LUTs,DSP_slices,BRAMs,die_area_mm2,clock_MHz,latency_s,BER,link_distance_m,notes
+ref23,Adiono,2024,IEEE Access,Xilinx Zynq-7000 SoC,FPGA,,OFDM 16-QAM,,6.82,2.42,43046,48,,,100,0.0008,0,1.0,full-stack real-time OFDM baseband; 6.82 Mbps TCP throughput
+ref24,Ricci,2023,IEEE Trans. Instrum. Meas.,Altera MAX10,FPGA,,OOK + Chirp,,1.56,5.0,22063,12,,,,1.5e-06,,,latency bounded to 1.5 us
+ref27,Cheng,2026,IEEE WCNC,Xilinx Zynq-7020,FPGA,,OOK,LDPC,20,,,,,,,2e-05,0,6.0,
+ref25,Deng,2022,IEEE Photonics J.,Xilinx Kintex-7,FPGA,,PAM-4,,40,,8042,22,yes,,,,SER 1e-5,,physics-based nonlinear compensator
+ref26,Bober,2024,IEEE OJVT,Zedboard (Zynq),FPGA,,OOK,RS,17.41,,,,,,25,0.0039,PER~0,6.0,59.43 Mbps at 100 MHz clock; PER=1 at 6 m
+ref28,Li,2018,J. Lightwave Technol.,0.18um CMOS SoC,ASIC,0.18 um CMOS,OOK + CTLE,,24,0.0022,,,,0.28,,,1e-9,1.6,also 22 Mbps at 2.7 m
+ref29,Lu,2018,IEEE EDSSC,180 nm BCD SoC,ASIC,180 nm BCD,Manchester,FFE,12,,,,,4.0,,,,,
+ref30,Harada,2026,IEEE IoT J.,Arduino DUE (Cortex-M3),software,,OOK hybrid,FEC,2,,,,,,84,0.0012,<3e-3,1.6,
+ref31,Henao-Rios,2020,IEEE COLCOM,Zynq-7000 PS (Cortex-A9),software,,Diff. Manchester,,0.05,,,,,,,,,0.9,"PL unused for datapath; venue corrected to COLCOM, doi 10.1109/COLCOM50121.2020.9219756"
+ref79,Adiono,2024,APSIPA ASC,"Xilinx Zynq UltraScale+ RFSoC (xczu48dr, RFSoC 4x2)",FPGA,,OFDM QPSK/16-QAM,"Convolutional + Viterbi (1/2, 3/4)",54,0.776,23894,51,60,,200,,0 (no turbulence); 9.03e-3 (turbulence),1.5,"UOWC implementation; 49 MHz carrier, 32 MHz signal bandwidth. RF variant: 0.873 W at 5.4 Mbps"
+ref80,Qi,2025,IEEE/CIC ICCC,Dual FPGA (ALINX AX7021 Tx / AX7325B Rx),FPGA,,OOK,"5G-NR LDPC (BG2, R=0.588)",5,1.502,70.5% slice LUTs (Rx),,,,100,,FER 0 calm / 4.847e-5 wavy,1.07,0.732 W Tx + 0.770 W Rx; water-to-air OWC; 3 LEDs / 3 APDs; single LDPC core time-multiplexed
+ref81,Alindra,2022,ICIEE,Xilinx Artix-35T (xc7a35ticsg324-1L),FPGA,,DCO-OFDM 16-QAM,,,0.081,1014,6,1.5,,,,,,"POWER REPORTED BUT NO DATA RATE -> E_b underivable. ACO-OFDM variant: 0.082 W, 1025 LUTs, 7 DSPs"
+ref77,Ahmed,2019,IEEE MWSCAS,0.18 um CMOS,front-end,0.18 um CMOS,OOK (Manchester),,5,7.56e-05,,,,,,,,,current-mirroring integration (CMI) receiver front-end; 75.6 uW
+ref78,Quadir,2025,IEEE ISCAS,180 nm CMOS,front-end,180 nm CMOS,PRBS,,160,0.007,,,,,,,1e-9 (assumed per 802.15.7),,TIA with current-mirror ambient-light rejection; cancels up to 100 uA DC; ~11 pF PD input capacitance
+ref82,Min,2021,IEEE ASICON,(ASIC design study),ASIC,,DCO-OFDM with bit/energy allocation,,334,,,,,,,,,,NO POWER REPORTED and no die area. 334 Mbps is simulated; measured real-time rate ~21 Mbps with a 74 MHz LED
+ref83,Nguyen,2021,IEEE Trans. Green Commun. Netw.,NI PXIe-1085 + NI-7966R FPGA + NI-5781,FPGA,,"DCO-OFDM (index modulation, iDim)",,,,,,,,,,,,"NO POWER REPORTED; results given as spectral efficiency over a 20 MHz bandwidth, no Mbps stated"
+ref84,Kang,2019,IEEE GCCE,Xilinx Artix-7 XC7A200T (AC701),FPGA,,(baseband processor),,500,,,,,,,,,,NO POWER REPORTED
+ref85,Shao,2023,ICUFN,Intel/Altera Stratix IV EP4SE530H35I3,FPGA,,16-QAM single carrier,,2400,,,,,,,,,,NO POWER REPORTED; highest rate in the baseband corpus
+ref86,Zhang,2019,ICOCN,Xilinx ML605,FPGA,,DPSK,,10,,,,,,,,1e-5,66,NO POWER REPORTED; longest link distance in the baseband corpus
+ref87,Xu,2018,IEEE Photonics J.,Altera Cyclone IV EP4CE115,FPGA,,digital predistortion waveform shaping,,262,,,,,,,,,,NO POWER REPORTED
+ref88,Liu,2024,IEEE Photonics J.,Xilinx Spartan-6 (Alinx AX545),FPGA,,hybrid VL/IR with dimming control,,20,,,,,,,,,,NO POWER REPORTED
+ref89,Wei,2021,IEEE Photonics J.,NI PXIe-7975R,FPGA,,QAM-OFDM,,105.54,,,,,,,,,,"NO POWER REPORTED; parallel micro-LED bulb, multi-user video"
+ref90,Avatamanitei,2020,Sensors (MDPI),"Microcontroller (180 MHz, unspecified)",software,,"OOK + DSSS, Manchester/Miller",,0.05,,,,,,,,,,NO POWER REPORTED; automotive VLC
+ref91,Wang,2023,ACP/POEM,Xilinx Kintex-7 XC7K325T,FPGA,,OOK,,1,,,,,,,,,,NO POWER REPORTED; 250 m daytime LED-OWC
+ref92,Wang,2023,ACP/POEM,Xilinx Zynq-7000,FPGA,,"multi-user OFDM, SDN bit and power loading",,30,,,,,,,,,,NO POWER REPORTED; check occupied bandwidth for a beta point
+ref93,Zhao,2025,IEEE ICCT,Xilinx Zynq-7000,FPGA,,"multi-user NOMA-OFDM, SDN adaptive bit/power loading",,85-218,,,,,,,,,,NO POWER REPORTED; check occupied bandwidth for a beta point
+ref94,Wang,2024,ACP/IPOC,Xilinx XC7Z020 (Tx) / XC7K325T (Rx),FPGA,,OOK + frame sync,RS,100,,,,,,,,,,NO POWER REPORTED; daytime OWC
+ref95,Costanzo,2022,IEEE VTC2022-Spring,NI USRP 2920 (LabVIEW),software,,"adaptive energy saving, saturation avoidance",,1,,,,,,,,,,NO POWER REPORTED despite an energy-saving contribution
+ref96,Souza,2019,Global LiFi Congress,0.35 um AMS 2P4M CMOS,front-end,0.35 um CMOS,CTIA pixel Rx / APS-4T pixel Tx,,0.002,,,,,,,,,,NO POWER REPORTED; bidirectional LiFiX prototype
+ref97,Yusupovich,2025,OPTIMA,(not specified),(not specified),,DCO-OFDM / energy-aware OFDM / MIMO,,1000,,,,,,,,,,NO POWER REPORTED despite 'energy-efficient' framing
+ref98,Adiono,2019,EECSI,FPGA (unspecified),FPGA,,baseband processor,,,,,,,,,,,,NO POWER REPORTED and no data rate

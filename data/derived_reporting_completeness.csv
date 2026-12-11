@@ -1,0 +1,21 @@
+Sub-Corpus,Parameter,Reported_Count,Total_Applicable,Completeness_Pct
+Emitters (n=34),Emitters: -3 dB BW,30,34,88.23529411764706
+Emitters (n=34),Emitters: BW Convention,12,30,40.0
+Emitters (n=34),Emitters: Current Density J,20,34,58.8235294117647
+Emitters (n=34),Emitters: Signal BW B_occ,14,34,41.1764705882353
+Emitters (n=34),Emitters: Junction Cap. C_j,8,34,23.529411764705884
+Emitters (n=34),Emitters: Series Res. R_S,7,34,20.58823529411765
+Emitters (n=34),Emitters: Co-Reported R_S & C_j,4,34,11.764705882352942
+Receivers (n=15),Receivers: TIA Gain Z_T,12,15,80.0
+Receivers (n=15),Receivers: Noise i_n,11,15,73.33333333333333
+Receivers (n=15),Receivers: Power P_DC,7,15,46.666666666666664
+Receivers (n=15),Receivers: FOV / Concentrator,2,15,13.333333333333334
+Baseband (n=31),Baseband: Data Rate R_b,28,31,90.3225806451613
+Baseband (n=31),Baseband: Link Distance,9,31,29.032258064516128
+Baseband (n=31),Baseband: Power P_tot,8,31,25.806451612903224
+Baseband (n=31),Baseband: Latency,5,31,16.129032258064516
+Standards (n=19),Standards: PHY Rate,10,19,52.63157894736842
+Standards (n=19),Standards: MAC Goodput,6,19,31.57894736842105
+Standards (n=19),Standards: Handover Latency,3,19,15.789473684210526
+Standards (n=19),Standards: EVM Reported,1,19,5.2631578947368425
+Standards (n=19),Standards: Spectral Mask,0,19,0.0

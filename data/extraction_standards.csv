@@ -1,0 +1,20 @@
+ref_key,first_author,year,venue,target_standard,PHY_mode,channel_bandwidth_MHz,EVM_reported,spectral_mask_checked,MAC_method,PHY_rate_Mbps,MAC_throughput_Mbps,handover_latency_ms,link_distance_m,commercial_product,notes
+ref32,Purwita,2020,IEEE WCNC,IEEE 802.11bb,IQ-WDM upconverter,,no,no,,,,,,none,Measured. Optimises centre frequencies; EVM compliance limits omitted
+ref33,Ebmeyer,2025,IEEE GLOBECOM,IEEE 802.15.13,OFDM,100,no,no,,599.2,,,3.5 (error-free); 0 at 5.5,none,Measured. Peak rate at 0.5 m; throughput collapses to zero at 5.5 m
+ref34,Hinrichs,2020,ICTON,IEEE 802.15.13,Pulsed modulation PHY,25 / 50 (symbol rate),no,no,,,,,5.0 (error-free),none,Measured. MAC-layer throughput unreported
+ref35,Amjad,2019,IEEE ICC,IEEE 802.11,"SDR, 16-QAM",,no,no,CSMA/CA,1.35,,,50 (at 0.9 Mbps),none,Measured. Vehicular VLC
+ref36,Guzman,2023,IEEE Commun. Mag.,custom MAC,OOK,,no,no,CSMA,1.0,0.4,,,OpenVLC 1.4,Measured. UDP throughput 60% below PHY rate
+ref37,Ancillotti,2025,MSWiM,COTS / 802.11,,,no,no,,20,,<500,,COTS LiFi/WiFi,Measured. Predictive CRC-based handover
+ref99,Ungolo,2025,IEEE ISCC,IEEE 802.11bb,,,no,no,,,246.43 (DL) / 157.41 (UL),,"1.0, 1.5, 2.5",none,Measured. Opaque obstacles and human blockage drop throughput to zero even at close range; translucent paper preserves a link
+ref100,Cui,2025,IEEE Trans. Veh. Technol.,IEEE 802.11bb,802.11g over optical IF,25,no,no,CSMA/CA,,30.88,,3,Raspberry Pi CM4 (COTS Wi-Fi card),Measured. Omnidirectional optical transceiver; 3 m radius; RSS localisation to 4.24 cm mean error
+ref101,Linnartz,2021,EuCNC/6G Summit,IEEE 802.11bb / ITU-T G.9991,"D-MIMO, SDM + WDM over POF fronthaul",50 / 100 / 200,no,no,TDMA,350 (DL) / 250 (UL); 1000 prototype,,,0.5-1.0 indoor; up to 100 outdoor,Signify LiFi Access Key; MaxLinear G.9991 chipset,Measured. ELIoT project. Primary foundation is ITU-T G.9991 rather than 802.11bb. Sub-centimetre positioning above 50 MHz
+ref102,Zhang,2024,IEEE ICC Workshops,IEEE 802.11bb,"RF-over-VLC (LiRF), Wi-Fi 6 at 5 GHz",100,"yes (3.68%, up to 3.91% at output)",no,CSMA/CA,720,,,2,none,Measured. THE ONLY SURVEYED STUDY REPORTING EVM. OSRAM LERTBN7WM LED with Hamamatsu S5973 PIN
+ref103,Cheng,2023,Tsinghua Sci. Technol.,IEEE 802.15.7,camera-array Rx; passive retroreflective backscatter,,no,no,,,,,30,none,Measured. Multi-camera array receiver for vehicle tracking; passive VLC with LCD shutters at 240 bps over 30 m
+ref104,Vijayaraghavan,2021,IEEE PIMRC,proprietary,,,no,no,TDMA,,20,"0 (seamless, no TCP reconnection)",1,pureLiFi LiFi-XL AP,Measured handover; load-balancing algorithm evaluated in simulation. LOWEST HANDOVER LATENCY IN THE CORPUS
+ref105,Farnschlader,2024,EuCNC/6G Summit,none (5G NR / Wi-Fi / LiFi HetNet),,,no,no,,,,"900 (hard handover, 9 packets lost)",,LiFiMAX,Measured. free5GC testbed; proposes an Intelligent RRM Function for soft handover
+ref106,Ngo,2021,MedComNet,none,,,no,no,EDCA,,0.4,,,OpenVLC,Measured + NS-3. Wi-Fi EDCA AC_VI used to prioritise TCP ACKs on the uplink feedback channel
+ref107,Frometa Fonseca,2023,WONS,none,"OOK + PWM, dual visible/IR",,no,no,,,"0.4 (UDP, iPerf)",,0.6 and 1.2,OpenVLC (extended),Measured. Visible 380-780 nm (Cree XHP35B) and IR 800-1000 nm (LED Engin LZ4-00R708) with a broad-spectrum VTP4085H PD. Uplink figures not stated
+ref108,Tjabben,2023,ITG-Symposium Mobile Commun.,none,OOK,1,no,no,,0.4,,,0.7 to 3.0,none,Measured. Low-cost laser-diode jammer causes 100% packet loss at 10-14 ms jamming durations
+ref109,Vieira,2024,IEEE ISWCS,IEEE 802.15.7,OOK,,no,no,,0.01167,,,,OpenVLC 1.1 on BeagleBone Black,Measured. 802.15.7 MAC/PHY modelling with experimental validation on OpenVLC 1.1 (BeagleBone Black).
+ref110,Fredes,2022,IEEE ICA-ACCA,none,OOK,,no,no,,0.01167,,,,none (benchtop AWG + oscilloscope),Measured. No dedicated baseband platform; signal generation in MATLAB via Tektronix AFG31000.
+ref111,Zhang,2023,IEEE ICCC,none,pre-equalised,,no,no,,400,,,,none (discrete components),Measured. General second-order pre-equaliser (GSE) with discrete components; 400 Mbps over 2 m.

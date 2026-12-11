@@ -1,0 +1,35 @@
+ref_key,first_author,year,venue,device_type,nominal_dimension_um,array_config,wavelength_nm,f3dB_reported_MHz,f3dB_convention,series_resistance_ohm,junction_capacitance_pF,drive_current_density_A_cm2,optical_output_power_mW,B_occ_MHz,modulation,data_rate_Mbps,BER_or_EVM,link_distance_m,notes
+ref1,Lee,2026,IEEE Photonics J.,VCSEL single-pixel,12,single,510,3180,unstated,,,,,,NRZ-OOK,4500,2.6e-3,,convention not stated; chip-to-chip context
+ref2,Shan,2023,J. Lightwave Technol.,Micro-LED single-pixel,20,single,478,1282,optical,,12.74,,,1000,OFDM,4480,,,GaN substrate
+ref3,Huang,2020,IEEE EDL,Micro-LED matrix,30,6x6,,401,optical,,67.3,,356.7,,NRZ-OOK,1000,,,significant ISI
+ref4,Li,2023,IEEE EDL,Micro-LED single-pixel,20,single,450,3693,electrical,,0.90,,,,none,,,,E-E -3dB explicit; no transmission
+ref5,Shan,2025,J. Lightwave Technol.,Micro-LED ring array,20,9-parallel ring,406,1133,optical,,8100,6000,2.66,2000,OFDM,10250,,,thermal-induced BW
+ref6,Xu,2022,IEEE EDL,Micro-LED single-pixel,60,single,475,1530,optical,,,5996,1.5,1300,OFDM,5270,,,
+ref7,Xie,2024,J. Lightwave Technol.,Hybrid LED array,40+300,series hybrid,450,,N/R,,,,13.0,1500,DCO-OFDM,3390,,,authors reject single -3dB figure
+ref42,Wei,2022,J. Lightwave Technol.,GaN blue mini/micro-LED,75,2 chips parallel,448.5-459.6,307,unstated,,,565.9,0.170,,PAM-4,1300,2.25e-3,3,"307 MHz B2B, 278 MHz over 3 m; also 100/125/150/175 um tested; impedance ~50 ohm noted but R_S not printed"
+ref43,Liang,2023,IEEE Photonics J.,GaN cascade green micro-LED,10,4-pixel parallel,,1400,unstated,3.9,,5000,,,none,,,,R_S is dynamic resistance at 5 kA/cm2; also 20/40/80 um; no transmission experiment
+ref44,Zhu,2022,IEEE Photonics J.,Non-polar blue GaN micro-LED,40,single mesa,460.35-465.64,911,unstated,,,1000,0.23,500,OFDM,2000,<3.8e-3,0.5,also 508 MHz at 10 A/cm2 and 649 MHz at 50 A/cm2; low-current-density highlight
+ref45,Guo,2025,IEEE EDL,GaN micro-LED,34,2x2 parallel,,172,unstated,39.21,9.86,3500,5.70,,none,,,,"R_S dynamic at 3 kA/cm2, C_j at 0 V; ring p-electrode; no transmission"
+ref46,Zhang,2023,IEEE EDL,GaN single-contact micro-LED,20/50/100,single,525,,N/R,20,40,,,,none,,,,AC-driven mechanism study; R_S and C_j are equivalent-circuit model values; no bandwidth or link
+ref47,Huang,2024,IEEE Trans. Electron Devices,GaN freestanding micro-LED,10/20,single,420.6-427.5,1030,unstated,,,31900,2.1,800,OFDM,4080,3.2e-3,0.1,823 MHz at 21.8 kA/cm2; peak rate at 15.9 kA/cm2 with 5.54 mW
+ref48,Chang,2021,IEEE Photonics J.,Green semipolar (20-21) micro-LED,50,2x3 array,550,1102,unstated,,,,2.2,,OFDM,4343,2.474e-3,0.25,1048 MHz at 20 mA; current density not computed by authors; 2.2 mW quoted at 120 mA
+ref49,Sun,2023,IEEE Photonics Technol. Lett.,Green GaN micro-LED on Si,80,single,502,320,optical,,,,,,OFDM (16-QAM),6040,3.8e-3,0.25,Volterra predistorter + single-tap postdistorter raised rate from 4.89 to 6.04 Gbps
+ref50,Xie,2020,IEEE Photonics Technol. Lett.,GaN series-biased micro-LED array,20,3x3 series,450,980,optical,165,,11150,10.0,2300,OFDM,11740,3.8e-3,0.3,"DUAL-CONVENTION: authors report -6 dB E-E = 980 MHz, i.e. -3 dB E-O; link at 8.12 kA/cm2; distances to 20 m"
+ref51,Jin,2025,J. Lightwave Technol.,Violet micro-LED array (non-common-n),40,2-pixel SDM,,220.94,unstated,34.13,3.902,4000,8.06,2000,OFDM,19300,3.7e-3,1.2,"common-n variant: 199.55 MHz, R_S 37.54 ohm, C_j 28.446 pF, 6.96 mW; 9.58+9.72 Gbps per channel"
+ref52,Jin,2025,J. Lightwave Technol.,c-plane green micro-LED,10,single / 8- / 9-pixel series,502-514,1265.80,BOTH (E-E and E-O),,,40000,3.16,2000,OFDM,9060,3.7e-3,0.2,"DUAL-CONVENTION: E-E 1265.80 MHz AND E-O 2188.96 MHz for the SAME device at 40 kA/cm2; array link at 12.5 kA/cm2; 8.14 Gbps at 1 m, 6.23 Gbps at 3 m"
+ref53,Rao,2024,J. Lightwave Technol.,"Blue micro-LED, freestanding GaN",60,single,450,1982,optical,,,10000,4.57,2000,OFDM,10547,<3.8e-3,0.2,DUAL-CONVENTION stated: -3 dB E-O = -6 dB E-E; size sweep 20/40/60/80/100/300 um -> 2286/2185/1982/1493/1296/209.5 MHz
+ref54,Xu,2023,IEEE Photonics J.,Semi-polar (20-21) green micro-LED,60,single,510.4-520.2,1035,unstated,,,146,,850,OFDM (64-QAM),3483,2.62e-3,0.31,"blue variant 790 MHz at 1584.7 A/cm2, 3495 Mbps; 1.035 GHz at only 146 A/cm2 via reduced QCSE"
+ref55,Lei,2024,IEEE Trans. Electron Devices,c-plane vertical micro-LED array on Si,40x40,3x2 parallel,,578,unstated,,,2000,25.5,,OOK,1610,3.51e-3,1,Si doping 8e18 cm-3 in first quantum barrier suppresses QCSE
+ref56,Lu,2024,IEEE EDL,"Green micro-LED, pre-strained",50x100,single,,197.3,unstated,,,1000,,,DCO-OFDM (16-QAM),1100,2.1e-3,,intrinsic 197.3 MHz; 498 MHz transmitted after equalisation; device doubles as photodetector
+ref57,Lu,2023,J. Lightwave Technol.,InGaN red micro-LED on Si,40,single,647,533.15,unstated,79-1070,,5000,,400,OFDM,1103,3.8e-3,0.25,R_S varies 79-1070 ohm across 150->20 um sweep; monolithic WDM red/yellow/green by drive current; 485.66/758.07/1103 Mbps
+ref58,Lu,2024,J. Lightwave Technol.,Green micro-LED,50x100,single,500,285,unstated,,,2000,,,OFDM (16-QAM),1050,1.1e-3,1.2,"full-duplex transceiver; as receiver 79 MHz, 444 MHz with equaliser"
+ref59,Xie,2019,J. Lightwave Technol.,Micro-LED series-biased array,40,3x3 series,450,285,optical,,,3200,18.0,1350,OFDM,4810,3.8e-3,0.3,DUAL-CONVENTION: explicitly '6-dB electrical = 3-dB optical'; link at 1074.8 A/cm2; OOK 1950 / 4-PAM 2370 Mbps
+ref60,Chai,2022,IEEE EDL,Micro-LED,30,3x3 parallel,,606,unstated,7.9,49.90,7910,15.0,,none,,,,"R_S 7.9 ohm at 1.98 kA/cm2, C_j 49.90 pF at -5 V; 1x1..6x6 sweep: R_S 72.5/16.7/7.9/4.2/2.3/1.8 ohm, C_j 45.98-58.03 pF; no link"
+ref61,Lei,2025,IEEE EDL,Micro-LED array (graded-In barriers),40x40,2x3,,580,unstated,,,2000,28.9,,none,,,,polarisation self-screening via graded In composition; no transmission
+ref62,Zhang,2021,IEEE Photonics Technol. Lett.,Micro-LED,75,parallel pair,,512,unstated,,,,,,DCO-OFDM,1200,2.4e-3,0.6,512 MHz modulation bandwidth at 40 mA; separately quotes 300 MHz E-O bandwidth; spatial diversity with MRC
+ref63,Lei,2025,IEEE EDL,Micro-LED array (trapezoidal AlInGaN EBL),40x40,2x3,,643,unstated,,,2000,24.4,900,OFDM,4200,,1,bit allocation supported to 900 MHz
+ref64,Osahon,2024,IEEE Photonics Technol. Lett.,SM-VCSEL,,single,850,6200,unstated,,,,0.707,,DMT,38000,3.7e-3,2.5,eye-safe -1.47 dBm at ~2.2 mA bias; error-free net rate ~17 Gbps at -7 dBm received
+ref65,Khan,2021,IEEE Access,VCSEL array,7,7x7 crisscross mesa,850,11000,electrical,,,,,,NRZ,12500,,,E-O bandwidth ~11 GHz at ~8 mA; max single-mode array power ~90 mW
+ref66,Soltani,2022,Proc. IEEE,(tutorial - no device),,,,,N/R,,,,,,none,,,,MPE and maximum transmit power framework per IEC/ANSI; no original device data
+ref67,Bera,2023,IEEE Access,Blue laser diode (OSRAM PL450B),,single,450,1200,"electrical (-10 dB, NOT -3 dB)",,,,80.0,,DCO-OFDM (16-QAM),1700,2.8e-3,1.85,THIRD THRESHOLD: authors quote a -10 dB modulation bandwidth; near-IR 1064 nm LD variant reached 2550 Mbps at 64-QAM
+ref68,Gilli,2025,J. Lightwave Technol.,(review - no device),,,,,N/R,,,,,,none,,,,VCSEL OWC review; S21/LIV plots labelled 'typical'; no original device-level parameters

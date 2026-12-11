@@ -1,0 +1,7 @@
+ref_key,first_author,year,device_type,R_S_ohm,R_S_is_lower_bound,C_j_pF,f_RC_MHz,f_3dB_measured_MHz,measured_to_RC_ratio
+ref5,Shan,2025,Micro-LED ring array,1.0,True,8100.0,19.65,1133.0,57.663
+ref45,Guo,2025,GaN micro-LED,39.21,False,9.86,411.67,172.0,0.418
+ref46,Zhang,2023,GaN single-contact micro-LED,20.0,False,40.0,198.94,,
+ref51,Jin,2025,Violet micro-LED array (non-common-n),34.13,False,3.902,1195.08,220.94,0.185
+ref60,Chai,2022,Micro-LED,7.9,False,49.9,403.73,606.0,1.501
+ref51_common_n,Jin (common-n),2025,Violet micro-LED array (common-n),37.54,False,28.446,149.04,199.55,1.339

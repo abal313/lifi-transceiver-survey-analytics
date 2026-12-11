@@ -1,0 +1,15 @@
+ref_key,label,subsystem_class,platform,data_rate_Mbps,power_mW,E_b_pJ_per_bit
+ref75,Pan 2020 (65 nm CMOS),Analogue Front-End (CMOS TIA/Rx),65 nm CMOS,25000.0,3.0,0.12
+ref12,Semsar Parapari 2020 (0.18 um CMOS),Analogue Front-End (CMOS TIA/Rx),0.18 um CMOS,7800.0,18.0,2.3076923076923075
+ref70,Ma 2025 (28 nm CMOS),Analogue Front-End (CMOS TIA/Rx),28 nm CMOS,10000.0,121.0,12.1
+ref69,Li 2023 (180 nm CMOS),Analogue Front-End (CMOS TIA/Rx),180 nm CMOS,2000.0,24.3,12.15
+ref71,Yang 2025 (180 nm CMOS),Analogue Front-End (CMOS TIA/Rx),180 nm CMOS,5000.0,70.0,14.0
+ref77,Ahmed 2019 (0.18 um CMOS),Analogue Front-End (CMOS TIA/Rx),0.18 um CMOS,5.0,0.0756,15.12
+ref72,Zhong 2025 (0.18 um CMOS),Analogue Front-End (CMOS TIA/Rx),0.18 um CMOS,5000.0,112.9,22.58
+ref78,Quadir 2025 (180 nm CMOS),Analogue Front-End (CMOS TIA/Rx),180 nm CMOS,160.0,7.0,43.75
+ref28,Li 2018 (0.18um CMOS SoC),Digital Baseband (CMOS ASIC),0.18um CMOS SoC,24.0,2.2,91.66666666666667
+ref74,Schneider-Hornstein 2023 (180 nm CMOS),Analogue Front-End (CMOS TIA/Rx),180 nm CMOS,50.0,24.15,483.0
+ref79,Adiono 2024 (Xilinx Zynq UltraScale+ RFSoC),Digital Baseband (FPGA / SoC),"Xilinx Zynq UltraScale+ RFSoC (xczu48dr, RFSoC 4x2)",54.0,776.0,14370.37037037037
+ref80,Qi 2025 (Dual FPGA),Digital Baseband (FPGA / SoC),Dual FPGA (ALINX AX7021 Tx / AX7325B Rx),5.0,1502.0,300400.0
+ref23,Adiono 2024 (Xilinx Zynq-7000 SoC),Digital Baseband (FPGA / SoC),Xilinx Zynq-7000 SoC,6.82,2420.0,354838.70967741933
+ref24,Ricci 2023 (Altera MAX10),Digital Baseband (FPGA / SoC),Altera MAX10,1.56,5000.0,3205128.205128205
